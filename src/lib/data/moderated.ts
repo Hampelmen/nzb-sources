@@ -504,7 +504,7 @@ export const moderated: Indexer[] = [
     name: 'Treasure-Maps',
     url: 'https://treasure-maps.com/',
     registration: 'open',
-    payments: ['Stripe', 'BTCPAY'],
+    payments: ['BTCPAY'],
     crypto: ['BTC', 'DASH', 'ETH', 'LTC', 'XMR', 'etc'],
     content: 'DE, EN, ES, FI, ...',
     memberships: [
