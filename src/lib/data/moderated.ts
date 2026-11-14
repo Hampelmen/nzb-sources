@@ -514,6 +514,20 @@ export const moderated: Indexer[] = [
     ],
   },
   {
+    id: 'searchnzb',
+    name: 'SearchNZB',
+    url: 'https://searchnzb.com/',
+    registration: 'invite',
+    payments: ['Stripe,' 'NowPayments'],
+    crypto: ['BTC', 'ETH', 'LTC', 'XMR', 'etc'],
+    content: 'EN, ...',
+    memberships: [
+      { nameKey: 'trial', name: 'trial', apiPerDay: 25, nzbPerDay: 5, duration: '3 days', priceKey: 'free' },
+      { name: 'Year', apiPerDay: 'unlimited', nzbPerDay: 'unlimited', duration: '1 year', price: '$15' },
+      { name: 'Lifetime', apiPerDay: 'unlimited', nzbPerDay: 'unlimited', duration: 'Lifetime', price: '$60' },
+    ],
+  },
+  {
     id: 'squareeyed',
     name: 'SquareEyed',
     url: 'https://squareeyed.org/',
