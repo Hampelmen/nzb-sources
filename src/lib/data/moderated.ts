@@ -5,7 +5,7 @@ export const moderated: Indexer[] = [
     id: 'abnzb',
     name: 'abNZB',
     url: 'https://abnzb.com/',
-    registration: 'open',
+    registration: 'invite',
     payments: ['CoinPayments'],
     crypto: ['XMR', 'BCH', 'ZEC', 'BTC', 'LTC'],
     content: 'EN',
