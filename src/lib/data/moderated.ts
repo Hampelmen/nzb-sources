@@ -517,7 +517,7 @@ export const moderated: Indexer[] = [
     id: 'searchnzb',
     name: 'SearchNZB',
     url: 'https://searchnzb.com/',
-    registration: 'invite',
+    registration: 'open',
     payments: ['Stripe', 'NowPayments'],
     crypto: ['BTC', 'ETH', 'LTC', 'XMR', 'etc'],
     content: 'EN, ...',
